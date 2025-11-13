@@ -1,0 +1,51 @@
+.calendarCard {
+  width: 300px;
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.headerDropdowns {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.daysOfWeek {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-weight: bold;
+}
+
+.dayCell {
+  padding: 6px 0;
+}
+
+.datesGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-top: 6px;
+  gap: 4px;
+}
+
+.dateCell {
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: transparent;
+  color: #000;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.dateCell:hover {
+  background-color: #e0e0e0;
+  color: #000;
+}
+
+.selected {
+  background-color: #007bff;
+  color: #fff;
+}
